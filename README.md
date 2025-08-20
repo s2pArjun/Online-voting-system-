@@ -36,6 +36,3 @@ DOWNLOAD "Online Voting Management System Project"
    `password:  password`
    
 <br>
-
-## RESULTS
-
